@@ -3,6 +3,6 @@
 Página de vendas da VisionBox (OTT+): vídeo de vendas, planos com checkout da Cakto e Meta Pixel; publicada pela Vercel.
 
 ## Como trabalhar aqui
-- Autonomia total, com a regra principal do workspace (alinhamento inicial): num pedido de trabalho, primeiro diga o que entendeu e faça as perguntas esclarecedoras, inclusive as de permissão para o que for sensível; depois execute, verifique e faça commit sem novas confirmações.
-- O dono (Washington) não é programador: explique o que aconteceu, por que importa e o que foi feito, em português simples, com datas absolutas. Detalhe técnico só quando ajudar a decidir.
+- Valem a regra principal e as regras comuns do workspace (o `CLAUDE.md` da raiz; no Codex, o `~/.codex/AGENTS.md`): elas não são repetidas aqui. Este arquivo guarda só o que é próprio deste projeto.
+- Enviar a `main` ao GitHub publica o site (Vercel): aqui o envio é publicação e só acontece com o sim do dono (exceção à regra comum do Git).
 - Ao terminar algo relevante, atualize o `HANDOFF.md` (estado atual no topo).
