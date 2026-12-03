@@ -1,5 +1,9 @@
 # HANDOFF: Página de Vendas
 
+## 2026-12-03: página PAUSADA a pedido do dono
+- A página principal (`index.html`) virou só o aviso "Página temporariamente indisponível" (sem Pixel, com noindex). Privacidade, Termos e Trocas continuam no ar, agora com noindex (fora do Google). As rotas `api/` (webhook da Cakto, API de Conversões) seguem funcionando.
+- **Para voltar ao ar:** `git revert` do commit "Página pausada" (a página completa está no commit anterior) e push na `main`, com o sim do dono. Decidir na volta se tira o noindex das páginas legais.
+
 ## 2026-11-06: Purchase da Cakto pela API de Conversões (PUBLICADO, 6bfa382), falta o token na Vercel
 - Pedido do dono ("vendeu 4 e só marcou 1"; briefing do chat Cérebro com "Pode" para token e publicação).
 - **Diagnóstico:** as 4 vendas (Lito, Bruno, Thiago, Osnildo, todas Mensal, 2026-11-05 e 06) chegaram ao webhook. A página não mandava Purchase; ele só saía do Clic CRM ao registrar a venda: Thiago, Osnildo e Bruno foram aceitos pela Meta (action_source chat, só telefone em hash, Bruno 19 h depois), Lito ainda não registrado. Sem e-mail, navegador nem IP, a Meta ligou só 1 ao anúncio. Na Meta: Compra com qualidade de correspondência 4.0/10; InitiateCheckout só 2 no mês.
