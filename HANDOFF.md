@@ -2,6 +2,7 @@
 
 ## 2026-12-03: página PAUSADA a pedido do dono
 - A página principal (`index.html`) virou só o aviso "Página temporariamente indisponível" (sem Pixel, com noindex). Privacidade, Termos e Trocas continuam no ar, agora com noindex (fora do Google). As rotas `api/` (webhook da Cakto, API de Conversões) seguem funcionando.
+- **Cakto também pausada (2026-12-03, 18:17):** os 4 planos ficaram Inativos (Status do produto, no fim do menu lateral de cada produto; o filtro "Status: Ativo" da lista os esconde). Os 4 links pay.cakto.com.br dão 404 "Produto não disponível". São pagamento único, sem assinatura afetada. Isso bloqueia também as vendas pelo WhatsApp. Para reativar: mesmo cartão de status, em cada produto.
 - **Para voltar ao ar:** `git revert` do commit "Página pausada" (a página completa está no commit anterior) e push na `main`, com o sim do dono. Decidir na volta se tira o noindex das páginas legais.
 
 ## 2026-11-06: Purchase da Cakto pela API de Conversões (PUBLICADO, 6bfa382), falta o token na Vercel
